@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+
+# Streamlit
+.streamlit/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+
+# Model artifacts (if you want cleaner repo history)
+models/
+
+# Logs
+*.log

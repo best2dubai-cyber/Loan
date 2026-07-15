@@ -28,3 +28,5 @@ python train.py
 ```bash
 streamlit run app.py
 ```
+
+> For Streamlit Community Cloud deployment, push the repo to GitHub and connect it in the Streamlit dashboard. If deployment fails due to Python version, use Python 3.11.
